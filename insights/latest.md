@@ -1,5 +1,5 @@
-# Week of 2026-11-30
-**Verdict:** Nothing logged 11-30 to 12-06 and 11-14 is still the only logged day in 28, so there's not enough data to judge your deficit or trend.
+# Week of 2026-12-01
+**Verdict:** Nothing logged 12-01 to 12-07, and 11-14 is still the only logged day in 28, so there's not enough data to judge your deficit or trend.
 ## Numbers
 - Avg in / out / net: no data this week; 28-day avg 1615 kcal (1 day, vs 2100 target) / no burn logged / -
 - Protein: no data this week; 28-day 55 g of 150 g target, hit 0/1 days

@@ -1,12 +1,11 @@
-# Week of 2026-12-01
-**Verdict:** Nothing logged 12-01 to 12-07, and 11-14 is still the only logged day in 28, so there's not enough data to judge your deficit or trend.
+# Week of 2026-12-03
+**Verdict:** Nothing logged 12-03 to 12-09, and 11-14 is still the only logged day in 28, so there isn't enough data to judge your deficit, protein or trend.
 ## Numbers
-- Avg in / out / net: no data this week; 28-day avg 1615 kcal (1 day, vs 2100 target) / no burn logged / -
-- Protein: no data this week; 28-day 55 g of 150 g target, hit 0/1 days
-- Weight: not logged (start 102.5 kg, goal 93.0 kg)
-- Gym: no workouts logged
+- Avg in / out / net: no data this week; 28-day avg 1615 kcal (1 day, vs 2100 target) / no burn logged / net unknown (goal -500)
+- Protein: no data this week; 28-day 55 g vs 150 g target, hit 0/1 days
+- Weight: not logged (start 102.5 kg, goal 93.0 kg); no gym logged
 ## What worked
-- The one logged day (11-14) stayed under the kcal target, 0 days over target+10%
+- The one logged day (11-14) stayed under the kcal target, with 0 days over target+10%
 - Chicken over rice gave 50 g of that day's 55 g protein
 ## Fix next week (max 3)
 - Log at least lunch daily (`l: chicken_over_rice`): 27 of 28 days are missing, and breakfast and dinner have never been logged
